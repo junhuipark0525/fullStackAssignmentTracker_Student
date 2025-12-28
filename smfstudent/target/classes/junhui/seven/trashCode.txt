@@ -1,0 +1,51 @@
+
+    // //load assignments
+    // public void loadAssignments(String class1, ObservableList<SmfAssignment>assignmentList) { 
+    //     try {
+    //         //assign status of the assignment based on how much time there's left until the due date
+    //         ps = conn.prepareStatement("SELECT \n" + //
+    //                             "\tassignment.assignmentName, \n" + //
+    //                             "\tassignment.assignmentGrade, \n" + //
+    //                             "\tassignment.assignmentDetail, \n" + //
+    //                             "\tassignment.weight, assignment.class, \n" + //
+    //                             "\tassignment.dueDate, \n" + //
+    //                             "\tDATEDIFF(assignment.dueDate, NOW()) AS daysRemaining,\n" + //
+    //                             "    CASE \n" + //
+    //                             "\t\tWHEN assignment.assignmentGrade IS NOT NULL THEN 'Completed'\n" + //
+    //                             "\t\tWHEN assignment.dueDate < NOW() THEN 'Overdue'\n" + //
+    //                             "        WHEN DATEDIFF(assignment.dueDate, NOW()) <= 3 THEN 'Due Soon'\n" + //
+    //                             "        ELSE 'Upcoming'\n" + //
+    //                             "\tEND AS status\n" + //
+    //                             "FROM assignment WHERE class = ?;"); 
+    //         ps.setString(1, class1);
+    //         rs = ps.executeQuery();
+
+    //         while (rs.next()) {
+    //             //avoid null pointer exception - some due date values are null
+    //             LocalDateTime due = null;
+    //             if (rs.getTimestamp("dueDate") != null) {
+    //                 due = rs.getTimestamp("dueDate").toLocalDateTime();
+    //             } 
+                
+    //             //load assignment
+    //             SmfAssignment assignment = new SmfAssignment(
+    //                 rs.getString("assignmentName"),
+    //                 rs.getInt("assignmentGrade"),
+    //                 rs.getString("assignmentDetail"),
+    //                 rs.getString("weight"),
+    //                 due,
+    //                 rs.getInt("daysRemaining"),
+    //                 rs.getString("status")
+    //             ); 
+
+    //             System.out.println(assignment);
+
+    //             assignmentList.add(assignment);
+
+    //         }
+
+    //     } catch (Exception e) {
+    //         e.printStackTrace();
+    //     }
+        
+    // }

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="900.0" prefWidth="1400.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="junhui.seven.SmfLoginController">
+   <children>
+      <AnchorPane prefHeight="900.0" prefWidth="1400.0" style="-fx-background-color: #ADB8BB;" styleClass="anchor" stylesheets="@loginStyle.css">
+         <children>
+            <Pane layoutX="370.0" layoutY="170.0" prefHeight="470.0" prefWidth="660.0" style="-fx-background-color: #F9F8F7;">
+               <children>
+                  <Button fx:id="btnLogin" defaultButton="true" layoutX="269.0" layoutY="320.0" mnemonicParsing="false" onAction="#readLoginEntered" prefHeight="37.0" prefWidth="122.0" styleClass="button1" stylesheets="@loginStyle.css" text="Login" />
+                  <TextField fx:id="txtStudentId" layoutX="191.0" layoutY="182.0" onAction="#onEnter" prefHeight="35.0" prefWidth="341.0" styleClass="textfield" stylesheets="@loginStyle.css" />
+                  <Label layoutX="250.0" layoutY="83.0" prefHeight="34.0" prefWidth="176.0" styleClass="label-bold" stylesheets="@loginStyle.css" text="SMF Tracker ">
+                     <font>
+                        <Font size="28.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="305.0" layoutY="124.0" prefHeight="23.0" prefWidth="54.0" stylesheets="@loginStyle.css" text="Login">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="93.0" layoutY="191.0" styleClass="label1" stylesheets="@loginStyle.css" text="Student ID">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="94.0" layoutY="259.0" stylesheets="@loginStyle.css" text="Password">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <PasswordField fx:id="txtPassword" layoutX="192.0" layoutY="250.0" prefHeight="35.0" prefWidth="341.0" styleClass="textfield" stylesheets="@loginStyle.css" />
+                  <Label layoutX="211.0" layoutY="382.0" prefHeight="16.0" prefWidth="147.0" text="Don't have an account? " />
+                  <Button fx:id="btnRegister" layoutX="352.0" layoutY="378.0" mnemonicParsing="false" onAction="#switchToRegistration" prefHeight="25.0" prefWidth="103.0" style="-fx-background-color: transparent;" styleClass="label-bold" stylesheets="@loginStyle.css" text="Register Here" />
+               </children>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </children>
+
+</VBox>

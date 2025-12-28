@@ -1,0 +1,81 @@
+/* Junhui Park
+ * May 8, 2025
+ * AP CSA
+ * CSS for assignment FXML
+ */
+
+* {
+    -fx-font-family: "Helvetica";
+}
+
+.stuInfoButton {
+    -fx-background-color: transparent;
+}
+
+.labelBold {
+    -fx-font-weight: bold;
+}
+
+.table-view {
+    -fx-background-color: white;
+    background-color: white;
+    -fx-border-color: #153147;
+    border-color: #153147;
+    -fx-border-radius: 5px;
+    border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #153147;
+    background-color: #153147;
+    -fx-background-radius: 5px 5px 0px 0px;
+    -fx-pref-height: 70px;
+}
+
+.table-view .column-header-background .label {
+    -fx-text-fill: white;
+}
+
+.table-column{
+    -fx-alignment: center;
+    
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    background-color: transparent;
+    -fx-font-weight: bold;
+    font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #ecf0f1;
+    background-color: #ecf0f1;
+    -fx-text-fill: #2c3e50;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fbfbfb;
+    background-color: #fbfbfb;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #d5d7ff;
+    background-color: #d5d7ff;
+    -fx-text-fill: #2c3e50;
+}
+
+.table-row-cell:selected .label {
+    -fx-text-fill: #2c3e50;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #2c3e50;
+}
+
+.table-row-cell:filled:selected:focused {
+    -fx-background-color: #d5e8f6;
+    background-color: #d5e8f6;
+    -fx-text-fill: #2c3e50;
+}

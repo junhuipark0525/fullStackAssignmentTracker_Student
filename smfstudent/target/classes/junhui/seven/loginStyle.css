@@ -1,0 +1,45 @@
+/* Junhui Park
+ * May 8, 2025
+ * AP CSA
+ * CSS for login and registration FXML
+ */
+
+* {
+    -fx-font-family: "Helvetica";
+}
+
+.button1 {
+    -fx-background-color: tranparent;
+    -fx-font-weight: bold;
+    -fx-border-radius: 50px;
+    -fx-border-color: #153147;
+    -fx-border-width: 3px;
+}
+
+.deleteButton {
+    -fx-background-color: tranparent;
+    -fx-font-weight: bold;
+    -fx-border-radius: 50px;
+    -fx-border-color: #b12f28;
+    -fx-border-width: 3px;
+}
+
+.label-bold {
+    -fx-font-family: "Helvetica";
+    -fx-font-weight: bold;
+
+}
+
+.textfield {
+    -fx-background-radius: 10;
+
+}
+
+.logButton {
+    -fx-border-color: #447cff;
+    -fx-border-weight: 20;
+    -fx-background-color: tranparent;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+}
+

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="900.0" prefWidth="1400.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="junhui.seven.SmfAssignmentController">
+    <children>
+      <AnchorPane prefHeight="900.0" prefWidth="1400.0" style="-fx-background-color: #EDEAE4;" stylesheets="@assignmentStyle.css">
+         <children>
+              <Button fx:id="btnLogOut" layoutX="64.0" layoutY="68.0" onAction="#switchToPrimary" prefHeight="36.0" prefWidth="88.0" styleClass="button1" stylesheets="@loginStyle.css" text="Log Out" />
+            <Label fx:id="lblName" layoutX="219.0" layoutY="76.0" prefHeight="32.0" prefWidth="536.0" styleClass="label-bold" stylesheets="@loginStyle.css" text="Welcome, NAME">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Label>
+            <TableView fx:id="tblAssignment" layoutX="222.0" layoutY="168.0" prefHeight="599.0" prefWidth="1048.0" stylesheets="@assignmentStyle.css">
+               <columns>
+                  <TableColumn fx:id="assignmentName" prefWidth="232.6913604736328" text="Assignment Name" />
+                  <TableColumn fx:id="assignmentDetail" minWidth="0.0" prefWidth="275.9732360839844" text="Details" />
+                  <TableColumn fx:id="assignmentGrade" prefWidth="121.52679443359375" text="Grade" />
+                  <TableColumn fx:id="dueDate" prefWidth="146.8724365234375" text="Due Date" />
+                  <TableColumn fx:id="weight" prefWidth="109.71807861328125" text="Weight" />
+                  <TableColumn fx:id="status" prefWidth="161.2818603515625" text="Status" />
+               </columns>
+            </TableView>
+            <Button fx:id="btnStuInfo" layoutX="1211.0" layoutY="68.0" mnemonicParsing="false" onAction="#infoPopup" prefHeight="32.0" prefWidth="120.0" styleClass="stuInfoButton" stylesheets="@assignmentStyle.css">
+               <graphic>
+                  <ImageView fitHeight="55.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@person.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Pane fx:id="personalInfoPopup" layoutX="500.0" layoutY="250.0" prefHeight="355.0" prefWidth="463.0" style="-fx-background-color: white;" visible="false">
+               <children>
+                  <Label fx:id="lblNamePopup" layoutX="35.0" layoutY="66.0" prefHeight="56.0" prefWidth="412.0" styleClass="labelBold" stylesheets="@assignmentStyle.css" text="NAME">
+                     <font>
+                        <Font size="36.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnPopupClose" layoutX="391.0" layoutY="14.0" mnemonicParsing="false" onAction="#infoPopupClose" prefHeight="33.0" prefWidth="33.0" style="-fx-background-color: transparent;">
+                     <graphic>
+                        <ImageView fitHeight="40.0" fitWidth="43.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@exitIcon.png" />
+                           </image>
+                        </ImageView>
+                     </graphic></Button>
+                  <Label layoutX="35.0" layoutY="136.0" prefHeight="33.0" prefWidth="60.0" styleClass="labelBold" stylesheets="@assignmentStyle.css" text="Class">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblClassPopup" layoutX="109.0" layoutY="136.0" prefHeight="33.0" prefWidth="339.0" text="CS CLASS DISPLAY">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="35.0" layoutY="186.0" prefHeight="33.0" prefWidth="60.0" styleClass="labelBold" stylesheets="@assignmentStyle.css" text="Grade">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblStudentGradePopUp" layoutX="108.0" layoutY="186.0" prefHeight="33.0" prefWidth="339.0" text="DISPLAY GRADE">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblStudentIdPopup" layoutX="149.0" layoutY="230.0" prefHeight="33.0" prefWidth="297.0" text="DISPLAY STUDENT ID">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="36.0" layoutY="230.0" prefHeight="33.0" prefWidth="104.0" styleClass="labelBold" stylesheets="@assignmentStyle.css" text="Student ID">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnDeleteAccount" layoutX="36.0" layoutY="289.0" mnemonicParsing="false" onAction="#deleteAccount" styleClass="deleteButton" stylesheets="@loginStyle.css" text="Delete Account" />
+               </children>
+               <effect>
+                  <DropShadow />
+               </effect>
+            </Pane>
+         </children></AnchorPane>
+    </children>
+
+</VBox>
